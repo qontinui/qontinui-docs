@@ -28,19 +28,19 @@ Trivial changes (typo fixes, single-line documentation tweaks) do not require a 
 
 ## Code style
 
-This repository follows the conventions documented in `CLAUDE.md` (project root). Highlights:
+This repository follows these conventions:
 
 - Edit existing files in preference to creating new ones; keep changes scoped to the task.
 - No comments unless the *why* is non-obvious. Don't narrate what well-named code already says.
 - No backwards-compatibility shims unless explicitly requested.
-- For Python: Black + ruff. For TypeScript/JavaScript: project's Prettier + ESLint config. For Rust: `cargo fmt` + `cargo clippy`.
-- Run the test suite before opening a PR. CI will reject unformatted or lint-failing code.
+- This is a Docusaurus site with no linter, formatter or type-checker set up: `package.json` defines no lint, format or test script, ESLint and Prettier are not dependencies, and `eslint.config.mjs` only lists ignore paths. The check that matters is `npm run build` (after `npm ci`), which fails on a broken internal link (`onBrokenLinks: "throw"` in `docusaurus.config.js`; a broken Markdown file link only warns). The README's Build section names the same command.
+- The `qontinui CI` workflow (`.github/workflows/qontinui-ci.yml`) runs `npm ci` and `npm run build` on every pull request; there is no test suite. `pre-commit run --all-files` runs only generic file checks from `.pre-commit-config.yaml` (YAML and JSON syntax, large files being added, merge-conflict markers); nothing checks Markdown style.
 
 ## Submitting a change
 
 1. Fork the repository and create a feature branch.
 2. Make your change. Add tests where appropriate.
-3. Run the local checks (lint, format, tests) — the per-repo `README` documents the exact commands.
+3. Run the local checks (`npm ci`, then `npm run build`; optionally `pre-commit run --all-files`) — the Code style section above says what each covers.
 4. Open a pull request against `main`. Describe the *why* in the PR body, not the *what* — the diff already shows the *what*.
 5. Sign the CLA as [`CLA.md`](CLA.md) §7 describes, if you have not signed it already.
 6. A maintainer will review. Expect feedback; we keep the bar high because every change becomes part of the shipped product.
