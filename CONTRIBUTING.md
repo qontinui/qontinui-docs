@@ -39,7 +39,7 @@ This repository follows these conventions:
 ## Submitting a change
 
 1. Fork the repository and create a feature branch.
-2. Make your change. Add tests where appropriate.
+2. Make your change. There is no test suite to extend; the build in step 3 is the check.
 3. Run the local checks (`npm ci`, then `npm run build`; optionally `pre-commit run --all-files`) — the Code style section above says what each covers.
 4. Open a pull request against `main`. Describe the *why* in the PR body, not the *what* — the diff already shows the *what*.
 5. Sign the CLA as [`CLA.md`](CLA.md) §7 describes, if you have not signed it already.
