@@ -285,13 +285,12 @@ result = executor.execute("automateWorkflow",
 
 ## Contributing Examples
 
-Want to contribute your own examples?
+Outside pull requests are not accepted at present, so examples are not taken from outside contributors. If that changes, [CONTRIBUTING.md](https://github.com/qontinui/qontinui-docs/blob/main/CONTRIBUTING.md) gives the terms and steps. A good example:
 
-1. Create a well-documented JSON file
-2. Add comments explaining the logic
-3. Include expected input/output
-4. Test thoroughly
-5. Submit a pull request
+1. Is a well-documented JSON file
+2. Has comments explaining the logic
+3. Includes expected input/output
+4. Has been tested thoroughly
 
 ## Additional Resources
 

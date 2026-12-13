@@ -84,12 +84,7 @@ Custom CSS can be added to `src/css/custom.css`.
 
 ## 🤝 Contributing
 
-We welcome contributions to the documentation! Please:
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Submit a pull request
+Outside pull requests are not accepted at present. [CONTRIBUTING.md](CONTRIBUTING.md) gives the terms and steps that apply if outside contributions open.
 
 ### Writing Guidelines
 

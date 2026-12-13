@@ -49,7 +49,11 @@ const config = {
         docs: {
           sidebarPath: "./sidebars.js",
           routeBasePath: "/",
-          editUrl: "https://github.com/qontinui/qontinui-docs/tree/main/",
+          // No `editUrl`: its "Edit this page" link opens the file on GitHub,
+          // whose edit button starts the fork-and-pull-request flow; outside PRs
+          // are not accepted at present (CONTRIBUTING.md). Restore
+          // `editUrl: "https://github.com/qontinui/qontinui-docs/tree/main/"`
+          // if outside contributions open.
         },
         // No blog: this repo has no posts, and the preset's blog plugin fails
         // the build when its content directory is absent. Re-enable by setting
